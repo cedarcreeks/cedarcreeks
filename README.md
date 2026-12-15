@@ -32,6 +32,8 @@ My professional background is in jet engine performance simulation, virtual envi
 
 **Quantitative Finance** — End-to-end trading pipelines: market screening, relative strength ranking, automated execution, risk management, and walk-forward backtesting.
 
+**Computational Photography** — Scanning, interpreting and developing analog film: colour science, sensitometry and a Rust image engine behind a native macOS interface.
+
 **Automation & Media** — Content tooling, AI-assisted workflows, and anything that removes repetitive work from the equation.
 
 &nbsp;
@@ -40,17 +42,34 @@ My professional background is in jet engine performance simulation, virtual envi
 
 | | |
 |---|---|
-| **Languages** | Python · MATLAB · C++ · JavaScript |
+| **Languages** | Python · Rust · Swift · MATLAB · C++ · JavaScript |
 | **Data** | NumPy · Pandas · Matplotlib · SQL |
 | **Optimization** | SMT · SciPy · EGO / Bayesian Optimization · Latin Hypercube Sampling |
 | **CFD & Simulation** | ANSYS Fluent · PyFluent · SU2 · OpenFOAM · X-Plane SDK · OpenFlight · SimConnect |
-| **Infrastructure** | Linux · Git · Docker · FastAPI · Cloudflare |
+| **Apps** | SwiftUI · AppKit · C ABI / FFI · SQLite |
+| **Infrastructure** | Linux · systemd · Raspberry Pi · Git · Docker · FastAPI · Cloudflare |
+
+&nbsp;
+
+## Projects
+
+**Open source**
+- [EHMbrAIn](https://github.com/cedarcreeks/EHMbrAIn) — AI-based vs traditional engine health monitoring on a synthetic CFM56-7B fleet
+- [optNACA](https://github.com/cedarcreeks/optNACA) — surrogate-based NACA airfoil optimization (SMT + XFOIL)
+- [gpu-backtester](https://github.com/cedarcreeks/gpu-backtester) — GPU-accelerated point-in-time equity backtester (CuPy)
+
+**In progress (private)**
+- **CedarLabs** — native macOS lab for analog film: scan, interpret, develop (Rust + SwiftUI)
+- **Thalos** — automated US equities trading system, running 24/7 on a Raspberry Pi 5
+- **TiresIAs** — systematic, pre-registered quant research on the S&P 500
+- **kyoma** — undervalued-housing tracker for Madrid
 
 &nbsp;
 
 ## Currently
 
-- Developing [Thalos](https://github.com/cedarcreeks/thalos), an automated US equities trading system
+- Building CedarLabs, a computational darkroom for analog film
+- Running and auditing Thalos in production
 - Building surrogate-based optimization pipelines for aerodynamic shape design
 - Exploring cross-platform deployment across Linux, Windows, macOS, and mobile
 - Researching AI-augmented engineering workflows
