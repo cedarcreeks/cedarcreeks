@@ -44,6 +44,7 @@ My professional background is in jet engine performance simulation, virtual envi
 |---|---|
 | **Languages** | Python · Rust · Swift · MATLAB · C++ · JavaScript |
 | **Data** | NumPy · Pandas · Matplotlib · SQL |
+| **ML & GPU** | LightGBM · PyTorch · CuPy · wgpu / WGSL (Metal) |
 | **Optimization** | SMT · SciPy · EGO / Bayesian Optimization · Latin Hypercube Sampling |
 | **CFD & Simulation** | ANSYS Fluent · PyFluent · SU2 · OpenFOAM · X-Plane SDK · OpenFlight · SimConnect |
 | **Apps** | SwiftUI · AppKit · C ABI / FFI · SQLite |
@@ -58,10 +59,13 @@ My professional background is in jet engine performance simulation, virtual envi
 - [optNACA](https://github.com/cedarcreeks/optNACA) — surrogate-based NACA airfoil optimization (SMT + XFOIL)
 - [gpu-backtester](https://github.com/cedarcreeks/gpu-backtester) — GPU-accelerated point-in-time equity backtester (CuPy)
 
+**Upstream**
+- [LightCraft](https://github.com/storytold/lightcraft) — proposed a faster colour noise reduction on the GPU with the same output, bit for bit ([#6366](https://github.com/storytold/lightcraft/issues/6366))
+
 **In progress (private)**
-- **CedarLabs** — native macOS lab for analog film: scan, interpret, develop (Rust + SwiftUI)
+- **CedarLabs** — native macOS lab for analog film: scan, interpret, develop (Rust engine built on LightCraft, GPU develop through wgpu/Metal, SwiftUI)
 - **Thalos** — automated US equities trading system, running 24/7 on a Raspberry Pi 5
-- **TiresIAs** — systematic, pre-registered quant research on the S&P 500
+- **TiresIAs** — systematic, pre-registered quant research on the S&P 500, paper-traded every week
 - **kyoma** — undervalued-housing tracker for Madrid
 
 &nbsp;
