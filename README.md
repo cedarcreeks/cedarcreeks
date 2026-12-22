@@ -32,7 +32,7 @@ My professional background is in jet engine performance simulation, virtual envi
 
 **Quantitative Finance** — End-to-end trading pipelines: market screening, relative strength ranking, automated execution, risk management, and walk-forward backtesting.
 
-**Computational Photography** — Scanning, interpreting and developing analog film: colour science, sensitometry and a Rust image engine behind a native macOS interface.
+**Computational Photography** — Scanning, interpreting and developing analog film: colour science, sensitometry and a Rust image engine behind a native macOS interface, down to the USB driver of the scanner.
 
 **Automation & Media** — Content tooling, AI-assisted workflows, and anything that removes repetitive work from the equation.
 
@@ -55,12 +55,13 @@ My professional background is in jet engine performance simulation, virtual envi
 ## Projects
 
 **Open source**
+- [CedarScan](https://github.com/cedarcreeks/CedarScan) — film and photo scanning on today's macOS with 226 Epson models, plus an open-source Rust driver for the Perfection V100
 - [EHMbrAIn](https://github.com/cedarcreeks/EHMbrAIn) — AI-based vs traditional engine health monitoring on a synthetic CFM56-7B fleet
 - [optNACA](https://github.com/cedarcreeks/optNACA) — surrogate-based NACA airfoil optimization (SMT + XFOIL)
 - [gpu-backtester](https://github.com/cedarcreeks/gpu-backtester) — GPU-accelerated point-in-time equity backtester (CuPy)
 
 **Upstream**
-- [LightCraft](https://github.com/storytold/lightcraft) — proposed a faster colour noise reduction on the GPU with the same output, bit for bit ([#6366](https://github.com/storytold/lightcraft/issues/6366))
+- [LightCraft](https://github.com/storytold/lightcraft) — proposed a faster colour noise reduction on the GPU with the same output, bit for bit ([#6366](https://github.com/storytold/lightcraft/issues/6366)), and reported, with a patch, film white points measured up to 7 % too dense ([#6395](https://github.com/storytold/lightcraft/issues/6395))
 
 **In progress (private)**
 - **CedarLabs** — native macOS lab for analog film: scan, interpret, develop (Rust engine built on LightCraft, GPU develop through wgpu/Metal, SwiftUI)
