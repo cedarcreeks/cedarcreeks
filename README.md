@@ -55,7 +55,9 @@ My professional background is in jet engine performance simulation, virtual envi
 ## Projects
 
 **Open source**
+- [CedarLabs](https://github.com/cedarcreeks/CedarLabs) — native macOS lab for analog film: scan, interpret, develop (Rust engine built on LightCraft, GPU develop through wgpu/Metal, SwiftUI); in progress
 - [CedarScan](https://github.com/cedarcreeks/CedarScan) — film and photo scanning on today's macOS with 226 Epson models, plus an open-source Rust driver for the Perfection V100
+- [Fujilink](https://github.com/cedarcreeks/Fujilink) — copies photos from a Fujifilm camera to a Mac over the camera's own Wi-Fi, read-only by design (Swift); not yet tried with a real camera
 - [EHMbrAIn](https://github.com/cedarcreeks/EHMbrAIn) — AI-based vs traditional engine health monitoring on a synthetic CFM56-7B fleet
 - [optNACA](https://github.com/cedarcreeks/optNACA) — surrogate-based NACA airfoil optimization (SMT + XFOIL)
 - [gpu-backtester](https://github.com/cedarcreeks/gpu-backtester) — GPU-accelerated point-in-time equity backtester (CuPy)
@@ -64,7 +66,6 @@ My professional background is in jet engine performance simulation, virtual envi
 - [LightCraft](https://github.com/storytold/lightcraft) — proposed a faster colour noise reduction on the GPU with the same output, bit for bit ([#6366](https://github.com/storytold/lightcraft/issues/6366)), and reported, with a patch, film white points measured up to 7 % too dense ([#6395](https://github.com/storytold/lightcraft/issues/6395))
 
 **In progress (private)**
-- **CedarLabs** — native macOS lab for analog film: scan, interpret, develop (Rust engine built on LightCraft, GPU develop through wgpu/Metal, SwiftUI)
 - **Thalos** — automated US equities trading system, running 24/7 on a Raspberry Pi 5
 - **TiresIAs** — systematic, pre-registered quant research on the S&P 500, paper-traded every week
 - **kyoma** — undervalued-housing tracker for Madrid
